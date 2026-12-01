@@ -37,6 +37,6 @@ module.exports = [
   { text: "George can't stop it. Bucket for Portland!",
     segs: [{ k: 'clip', a: 41.0, b: 41.45, speed: 0.37, cx: 550, g: 'E', interp: true },   // « bucket » à 1.22 s du début du bloc -> 41.0 + 1.22×0.37 = 41.45 (ballon dans le filet),
            { k: 'freeze', t: 41.5, cx: 550, g: 'E' }] },
-  { text: "No screen, no pass, no help. Isolation, step-back, and a three right over George's hand. What a shot from Damian Lillard!", tail: 0.4,
+  { text: "No screen, no pass, no help. Isolation, step-back, and a three right over George's hand. What a shot from Damian Lillard!", tail: 0,
     segs: [{ k: 'clip', a: 34.10, b: 39.75, cx: 450, g: 'E' }] },
 ];
