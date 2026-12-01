@@ -1,0 +1,7 @@
+work/tmp/
+work/clip.mp4
+work/clean.mp4
+work/*.wav
+work/*_brouillon.mp4
+work/build.log
+work/nohup.out
