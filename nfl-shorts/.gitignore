@@ -1,0 +1,10 @@
+clips/
+shots/
+sheets/
+tx/
+assets/
+mix.wav
+subs.ass
+*.mp4
+cover/raw.png
+__pycache__/
