@@ -174,7 +174,7 @@ BLOCKS.forEach((b) => b.segs.forEach((s) => {
   if (s.k === 'freeze') {
     const png = `${TMP}/fz_${s.t}.png`;
     if (!fs.existsSync(png)) ff(['-ss', `${s.t}`, '-i', SRC, '-frames:v', '1', png]);
-    ff(['-loop', '1', '-framerate', `${FPS}`, '-t', s.dur.toFixed(4), '-i', png, '-filter_complex', `[0:v]${chain(s, s.dur)}`,
+    ff(['-loop', '1', '-framerate', `${FPS}`, '-t', (s.dur + 0.2).toFixed(4), '-i', png, '-filter_complex', `[0:v]${chain(s, s.dur)}`,
       '-map', '[v]', '-frames:v', `${Math.round(s.dur * FPS)}`, '-c:v', 'libx264', '-crf', '16', '-preset', 'medium', '-r', `${FPS}`, out]);
   } else {
     ff(['-ss', `${s.a}`, '-t', `${(s.b - s.a + 0.1).toFixed(4)}`, '-i', SRC,
