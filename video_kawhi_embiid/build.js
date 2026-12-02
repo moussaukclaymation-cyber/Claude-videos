@@ -90,7 +90,7 @@ if (process.env.PLAN) {
 // ---- Rendu des segments -----------------------------------------------------------
 const ff = (args) => execFileSync('ffmpeg', ['-v', 'error', '-y', ...args], { stdio: 'inherit' });
 // Zones floutées (coordonnées source 1920x1080) : bandeau de score TNT (plan en direct 0–4.67 s)
-const BLUR = { E: [[1250, 815, 560, 150]] };
+const BLUR = { E: [[1200, 815, 610, 150]] };
 function blurChain(regs) {
   const n = regs.length;
   if (!n) return '';

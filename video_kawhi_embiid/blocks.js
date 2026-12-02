@@ -11,7 +11,7 @@ module.exports = [
   { text: 'Leonard sizes up his defender, and look who it is: Simmons, number twenty-five.',
     segs: [{ k: 'clip', a: 19.03, b: 20.0, speed: 0.5, cx: 980, g: 'E', interp: true },
            { k: 'freeze', t: 20.0, cx: 980, g: 'E' }],
-    stickers: [{ type: 'tri', at: { seg: 1, off: 0.1 }, x: 686, tip: 861, w: 40, h: 34, until: { seg: 1 } },
+    stickers: [{ type: 'tri', at: { seg: 1, off: 0.1 }, x: 686, tip: 868, w: 40, h: 34, until: { seg: 1 } },
                { type: 'tri', at: { word: 10 }, x: 560, tip: 800, w: 40, h: 34, until: { seg: 1 } }] },
   { text: "Now look at the help. Leonard goes right, and Embiid, number twenty-one, comes over to stop him. Now it's Simmons and Embiid: two defenders on one man.",
     segs: [{ k: 'clip', a: 1.5, b: 2.6, speed: 0.6, cx: 900, g: 'E', blur: true, interp: true },
