@@ -3,3 +3,6 @@ _work/src.mp4
 *.mp4
 *.wav
 *.mp3
+fonts/
+_work/fonts/
+_work/build_raw.js
