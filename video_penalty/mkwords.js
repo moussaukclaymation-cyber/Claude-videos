@@ -2,7 +2,7 @@
 const fs = require('fs');
 const segs = JSON.parse(fs.readFileSync(process.argv[2], 'utf8')).segments;
 // À ADAPTER à chaque vidéo : nombres écrits en chiffres par la transcription -> mots du script
-const SPLIT = { '25': ['veinticinco'], '0': ['cero'], '22': ['veintidós'], '6': ['seis'], '1': ['uno'], '1-0': ['uno', 'a', 'cero'], '1:0': ['uno', 'a', 'cero'] };
+const SPLIT = { '25': ['veinticinco'], '1': ['uno', 'a'], '0': ['cero'] };
 // Mots ajoutés par la transcription à supprimer : [mot, mot précédent, mot suivant]
 const DROP = [];
 const out = [];
