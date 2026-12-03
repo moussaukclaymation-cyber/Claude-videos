@@ -1,4 +1,4 @@
-// Montage "analyse d'action" façon @kalaboch11 – Kel'el Ware vs Knicks (dunk)
+// Montage "analyse d'action" façon @kalaboch11 – Bones Hyland vs Clippers (tir de la gagne)
 // Usage: node build.js                      -> timing estimé (pas de voix)
 //        node build.js voice.wav words.json -> timing réel (voix + minutage des mots)
 const fs = require('fs');
@@ -90,7 +90,7 @@ if (process.env.PLAN) {
 // ---- Rendu des segments -----------------------------------------------------------
 const ff = (args) => execFileSync('ffmpeg', ['-v', 'error', '-y', ...args], { stdio: 'inherit' });
 // Zones floutées (coordonnées source 1920x1080) : bandeau de score TNT (plan en direct 0–4.67 s)
-const BLUR = { E: [[448, 910, 1026, 132], [1795, 28, 110, 120]] }; // bandeau score FanDuel + logo Bucks
+const BLUR = { E: [[478, 900, 1000, 125]] }; // bandeau de score (plans en direct uniquement)
 function blurChain(regs) {
   const n = regs.length;
   if (!n) return '';
@@ -102,7 +102,7 @@ function blurChain(regs) {
 }
 function chain(s, durOut) {
   const g = GEO[s.g];
-  const DELOGO = (s.blur !== false ? blurChain(BLUR[s.g]) : '') + 'null';
+  const DELOGO = (s.blur ? blurChain(BLUR[s.g]) : '') + 'null';
   const cx0 = s.cx, cx1 = s.cx1 ?? s.cx;
   const X = cx0 === cx1 ? `${cx0}` : `'${cx0}+(${cx1 - cx0})*min(t/${durOut.toFixed(4)}\\,1)'`;
   const bgW = Math.round(g.ch * 9 / 16 / 2) * 2;
@@ -220,7 +220,7 @@ ${ev.map((e) => e.replace(',Cap,,0,0,0,,', ',Cap,,0,0,0,,{\\an5\\pos(540,1527)}'
 fs.writeFileSync(`${TMP}/overlay.ass`, ass);
 
 // ---- Rendu final -----------------------------------------------------------------------
-const OUT = `${DIR}/${VOICE ? 'ware_knicks_final.mp4' : 'ware_knicks_brouillon_sans_voix.mp4'}`;
+const OUT = `${DIR}/${VOICE ? 'hyland_clippers_final.mp4' : 'hyland_clippers_brouillon_sans_voix.mp4'}`;
 const vf = `subtitles=filename=tmp/overlay.ass:fontsdir=fonts`;
 if (VOICE) {
   const list = [];
