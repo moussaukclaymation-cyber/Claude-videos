@@ -19,53 +19,53 @@ const WMT = { A: 761.8, P: 1893.8 }, WMV = 98.93, WMP = 1910, WMY = 893, WMH = 5
 
 const BLOCKS = [
   // 0 accroche
-  { text: 'Esta jugada de Lamine Yamal merece ser considerada una de las mejores del año.',
+  { text: 'Este gol demuestra que Lamine Yamal es el mejor jugador del mundo ahora mismo.',
     segs: [{ k: 'clip', src: 'A', a: 3.0, b: 5.6, cx: 480, g: 'E', interp: true }] },
   // 1 contexte
-  { text: 'Minuto veinticinco. Barcelona y Atlético empatan a cero, y Yamal se planta frente a Hancko.',
+  { text: 'Minuto veinticinco, empate a cero contra el Atlético. Yamal tiene el balón, y se planta frente a Hancko.',
     segs: [{ k: 'freeze', src: 'A', t: 3.0, cx: 560, g: 'E' }],
-    stickers: [{ type: 'tri', at: { word: 9 }, x: 291, tip: 632 },
-               { type: 'tri', at: { word: 14 }, x: 824, tip: 698 }] },
+    stickers: [{ type: 'tri', at: { word: 8 }, x: 291, tip: 632 },
+               { type: 'tri', at: { word: 17 }, x: 824, tip: 698 }] },
   // 2
-  { text: 'Fijaos en su conducción: el balón pegado al pie, y amaga una y otra vez para desequilibrar a su defensor.',
+  { text: 'Fijaos en su conducción: el balón pegado al pie, y amaga una y otra vez para desequilibrar a Hancko.',
     segs: [{ k: 'clip', src: 'A', a: 3.0, b: 6.0, cx: 560, cx1: 200, g: 'E', interp: true }] },
   // 3
-  { text: 'Llega un segundo defensor, el número veintidós. Ahora Yamal tiene a dos rivales encima, casi sin espacio.',
+  { text: 'Entonces llega Grimaldo para ayudar. Ahora Yamal tiene a dos defensores encima: Hancko y Grimaldo.',
     segs: [{ k: 'freeze', src: 'A', t: 6.0, cx: 200, g: 'E' }],
-    stickers: [{ type: 'tri', at: { word: 3 }, x: 89, tip: 629 },
-               { type: 'tri', at: { word: 8 }, x: 657, tip: 510 },
+    stickers: [{ type: 'tri', at: { word: 2 }, x: 89, tip: 629 },
+               { type: 'tri', at: { word: 6 }, x: 657, tip: 510 },
                { type: 'tri', at: { word: 12 }, x: 1020, tip: 560 }] },
   // 4
   { text: 'Pero no se rinde: se mete entre los dos, y con su conducción, arrastra a los defensores hacia él.',
     segs: [{ k: 'clip', src: 'A', a: 6.0, b: 9.0, cx: 200, cx1: 0, g: 'E', interp: true }] },
   // 5
-  { text: 'Se escapa de los dos rivales, y ahora tiene espacio para acelerar hacia la portería.',
+  { text: 'Se escapa de los dos, y ahora tiene espacio para acelerar hacia la portería.',
     segs: [{ k: 'clip', src: 'A', a: 9.0, b: 12.0, cx: 0, g: 'E', interp: true }] },
   // 6
-  { text: 'Mirad la repetición: delante tiene al número seis.',
+  { text: 'Mirad la repetición: delante le espera Koke, el capitán del Atlético.',
     segs: [{ k: 'freeze', src: 'A', t: 17.3, cx: 500, g: 'E' }],
     stickers: [{ type: 'tri', at: { word: 2 }, x: 354, tip: 445 },
                { type: 'tri', at: { word: 6 }, x: 873, tip: 736 }] },
   // 7
-  { text: 'Lo encara, y lo supera con un cambio de ritmo.',
+  { text: 'Yamal lo encara, y recorta con un cambio de ritmo.',
     segs: [{ k: 'clip', src: 'A', a: 17.3, b: 19.8, cx: 500, cx1: 700, g: 'E', interp: true }] },
   // 8 tension
-  { text: 'Pero en plena carrera, Yamal cae dentro del área... ¡Penalti para el Barcelona!',
+  { text: 'Koke lo derriba dentro del área... ¡Penalti para el Barcelona!',
     segs: [{ k: 'clip', src: 'A', a: 19.8, b: 21.4, cx: 700, cx1: 760, g: 'E', interp: true }] },
   // 9
   { text: 'Oblak espera en la línea.',
     segs: [{ k: 'freeze', src: 'P', t: 0.3, cx: 385, g: 'E' }],
     stickers: [{ type: 'tri', at: { word: 0 }, x: 538, tip: 483 }] },
   // 10
-  { text: 'Raphinha está listo para lanzar el penalti.',
+  { text: 'Raphinha se prepara para lanzar el penalti.',
     segs: [{ k: 'clip', src: 'P', a: 7.0, b: 8.0, speed: 1, cx: 550, g: 'E' }, { k: 'freeze', src: 'P', t: 8.0, cx: 550, g: 'E' }],
     stickers: [{ type: 'circle', at: { seg: 1, off: 0.1 }, x: 854, y: 974, r: 47, th: 5 },
                { type: 'down', at: { seg: 1, off: 0.1 }, x: 854, tip: 917 }] },
   // 11
-  { text: 'Toma carrerilla... y golpea.',
+  { text: 'Toma carrerilla... y golpea con la izquierda.',
     segs: [{ k: 'clip', src: 'P', a: 8.9, b: 9.62, cx: 550, g: 'E', interp: true }] },
   // 12 révélation (« gol » = ballon sur la ligne à 10.10 s)
-  { text: 'Oblak se lanza hacia un lado... pero el balón va justo al otro. ¡Gol de Raphinha!',
+  { text: 'Oblak se lanza hacia un lado... pero el balón va raso, al otro. ¡Gol de Raphinha!',
     segs: [{ k: 'clip', src: 'P', a: 9.12, b: 10.6, speed: 0.35, flex: 'trim', cx: 450, g: 'E', interp: true }] },
   // 13 conclusion
   { text: 'Uno a cero para el Barcelona. Conducción, regate y penalti provocado: una jugada individual perfecta. ¡Qué auténtica obra de Lamine Yamal!', tail: 0.4,
