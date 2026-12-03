@@ -1,6 +1,6 @@
 // BLOCKS – Kel'el Ware vs Knicks (Bucks 114 – Knicks 103, 2 déc. 2026) – source 1920x1080, géométrie E partout
 // Plans : A large 87.0–89.5 (Brunson perd le ballon devant Rollins, Ware se jette dessus) | B 89.56–92.5 (Ware récupère ~90.3, remonte seul, Brunson derrière)
-//         C sous le panier 92.56–96.5 (dunk à une main, ballon dans le filet ≈ 93.42) | D 96.56–97.37 public debout
+//         C sous le panier 92.56–96.5 (dunk à une main, ballon dans le filet à 93.367) | D 96.56–97.37 public debout
 module.exports = [
   { text: "Kel'el Ware just finished off the Knicks with one of the wildest plays of the night, and it all started on defense.",
     segs: [{ k: 'clip', a: 89.56, b: 92.5, cx: 150, cx1: 250, g: 'E', interp: true }] },
@@ -34,8 +34,8 @@ module.exports = [
     stickers: [{ type: 'circle', at: { word: 4 }, x: 115, y: 1006, r: 70, th: 6, until: { seg: 0 } },
                { type: 'down', at: { word: 4 }, x: 115, tip: 926, until: { seg: 0 } }] },
   { text: "The Knicks can't stop it. Bucket for Milwaukee!",
-    segs: [{ k: 'clip', a: 93.067, b: 93.42, speed: 0.259, cx: 300, g: 'E', interp: true },
-           { k: 'freeze', t: 93.43, cx: 300, g: 'E' }] },
+    segs: [{ k: 'clip', a: 93.067, b: 93.367, speed: 0.2205, cx: 300, g: 'E', interp: true },
+           { k: 'freeze', t: 93.367, cx: 300, g: 'E' }] },
   { text: "Brunson loses it, Ware chases it down, takes it the length of the floor, and throws it down with one hand. Milwaukee goes up eleven, and the crowd is on its feet. What a play from Kel'el Ware!", tail: 0,
     segs: [{ k: 'clip', a: 87.0, b: 89.5, speed: 1.0, cx: 380, cx1: 200, g: 'E' },
            { k: 'clip', a: 89.56, b: 92.5, speed: 1.0, cx: 150, cx1: 250, g: 'E' },
