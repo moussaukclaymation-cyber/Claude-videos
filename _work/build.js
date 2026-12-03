@@ -240,7 +240,7 @@ BLOCKS.forEach((b) => (b.stickers || []).forEach((st) => {
 BLOCKS.forEach((b) => b.words.forEach((w, i) => {
   const t0 = b.vstart + (w.start - b.start), nxt = b.words[i + 1];
   let t1 = nxt ? b.vstart + (nxt.start - b.start) : b.vstart + (w.end - b.start) + 0.12;
-  t1 = Math.min(t1, b.vstart + (w.end - b.start) + 0.35);
+  t1 = Math.min(t1, b.vstart + (w.end - b.start) + 0.35, b.vstart + b.qdur);
   add(t0, t1, `{\\an5\\pos(540,1527)}${w.w}`, 2, 'Cap');
 }));
 fs.writeFileSync(`${TMP}/overlay.ass`, `[Script Info]
