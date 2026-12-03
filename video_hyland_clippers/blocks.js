@@ -1,6 +1,6 @@
 // BLOCKS – Bones Hyland vs Clippers (Wolves 124 – Clippers 122, 2 déc. 2026) – source 1920x1080, géométrie E
 // Plans : direct large 50.63–75.17 (bandeau flouté) | célébration 75.57–78.9 | replay 1 bord de terrain 79.35–85.07
-//         replay 2 sous le panier 85.07–90.5 (ballon dans le filet ≈ 88.25) | replay 3 vue du dessus 91.5–100.5
+//         replay 2 sous le panier 85.07–90.5 (ballon dans le filet à 88.55) | replay 3 vue du dessus 91.5–100.5
 module.exports = [
   { text: 'Bones Hyland just won this game for Minnesota with less than a second left, and the way he did it is crazy.',
     segs: [{ k: 'clip', a: 79.4, b: 82.0, cx: 760, cx1: 560, g: 'E', interp: true }] },
@@ -30,11 +30,11 @@ module.exports = [
            { k: 'freeze', t: 87.3, cx: 300, g: 'E' }],
     stickers: [{ type: 'circle', at: { word: 9 }, x: 592, y: 415, r: 100, th: 6, until: { seg: 1 } }] },
   { text: "Miller can't stop it. Bucket for Minnesota!",
-    segs: [{ k: 'clip', a: 87.3, b: 88.25, speed: 0.706, cx: 300, g: 'E', interp: true },
-           { k: 'freeze', t: 88.25, cx: 300, g: 'E' }] },
+    segs: [{ k: 'clip', a: 87.3, b: 88.55, speed: 0.929, cx: 300, g: 'E', interp: true },
+           { k: 'freeze', t: 88.55, cx: 300, g: 'E' }] },
   { text: 'From above, you can see the whole play again: the screen from Beringer, the drive at Miller, and the jumper right over him.',
     segs: [{ k: 'clip', a: 93.4, b: 99.9, cx: 450, g: 'E', interp: true }] },
   { text: "Less than a second to go, the Clippers' last shot doesn't go in, and Minnesota wins it. What a shot from Bones Hyland!", tail: 0,
     segs: [{ k: 'clip', a: 104.3, b: 106.2, speed: 1.0, cx: 500, g: 'E', blur: true },
-           { k: 'clip', a: 75.65, b: 78.8, cx: 500, g: 'E', interp: true }] },
+           { k: 'clip', a: 75.65, b: 78.8, cx: 500, g: 'E', blur: true, interp: true }] },
 ];
