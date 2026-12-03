@@ -2,7 +2,7 @@
 const fs = require('fs');
 const segs = JSON.parse(fs.readFileSync(process.argv[2], 'utf8')).segments;
 const B = require('./blocks.js');
-const NUM = { '7': 'seven', '90': 'ninety', '25': 'twentyfive', '21': 'twentyone', '4': 'four' };
+const NUM = { '22': 'twentytwo', '11': 'eleven', 'kela': 'kelel' };
 const norm = (w) => { const x = w.toLowerCase().replace(/[^a-z0-9]/g, '').replace(/'/g, ''); return NUM[x] || x; };
 const script = B.flatMap((b) => b.text.split(/\s+/));
 const out = []; let j = 0;
