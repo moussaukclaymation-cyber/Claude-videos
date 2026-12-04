@@ -2,9 +2,9 @@
 const fs = require('fs');
 const segs = JSON.parse(fs.readFileSync(process.argv[2], 'utf8')).segments;
 // À ADAPTER à chaque vidéo : nombres écrits en chiffres par la transcription -> mots du script
-const SPLIT = { '25': ['veinticinco'], '1': ['uno', 'a'], '0': ['cero'] };
+const SPLIT = { '70': ['setenta'], '0': ['cero', 'a'], '2': ['dos'], '3': ['tres'] };
 // Mots ajoutés par la transcription à supprimer : [mot, mot précédent, mot suivant]
-const DROP = [];
+const DROP = [['liga', 'la', 'minuto']];
 const out = [];
 const norm = (x) => (x || '').trim().replace(/[.,;:!?¡¿…"«»]/g, '');
 for (let i = 0; i < segs.length; i++) {
