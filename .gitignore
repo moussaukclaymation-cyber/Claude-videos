@@ -5,3 +5,10 @@ work/*.wav
 work/*_brouillon.mp4
 work/build.log
 work/nohup.out
+work2/tmp/
+work2/clip.mp4
+work2/clean.mp4
+work2/*.wav
+work2/*_brouillon.mp4
+work2/build.log
+work2/nohup.out
