@@ -237,9 +237,10 @@ BLOCKS.forEach((b) => (b.stickers || []).forEach((st) => {
   }
 }));
 // sous-titres mot à mot
-BLOCKS.forEach((b) => b.words.forEach((w, i) => {
-  const t0 = b.vstart + (w.start - b.start), nxt = b.words[i + 1];
+BLOCKS.forEach((b, bi) => b.words.forEach((w, i) => {
+  const t0 = b.vstart + (w.start - b.start), nxt = b.words[i + 1], nb = BLOCKS[bi + 1];
   let t1 = nxt ? b.vstart + (nxt.start - b.start) : b.vstart + (w.end - b.start) + 0.12;
+  if (!nxt && nb) t1 = Math.min(t1, nb.vstart + (nb.words[0].start - nb.start));
   t1 = Math.min(t1, b.vstart + (w.end - b.start) + 0.35);
   add(t0, t1, `{\\an5\\pos(540,1527)}${w.w}`, 2, 'Cap');
 }));
