@@ -12,3 +12,8 @@ work2/*.wav
 work2/*_brouillon.mp4
 work2/build.log
 work2/nohup.out
+work3/tmp/
+work3/clip.mp4
+work3/*.wav
+work3/*_brouillon.mp4
+work3/build.log
