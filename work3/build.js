@@ -10,7 +10,7 @@ const SRC = __dirname.replace(/\\/g, '/') + '/clip.mp4';   // clip source 16:9
 const OUT_NAME = 'vinicius_osasuna';                        // nom de sortie
 const LOGO = __dirname.replace(/\\/g, '/') + '/logo.png';   // '' si pas de logo
 const WM_W = 240, WM_ALPHA = 0.35;                          // filigrane : largeur px, opacité
-const XF = 'zoomin';                                        // transition entre angles de caméra
+const XF = 'smoothleft';                                        // transition entre angles de caméra
 const GEO = {                                               // fenêtres de recadrage par type de source
   E: { cw: 940, ch: 1080, cy: 0 },                          // image propre 1920x1080
 };
