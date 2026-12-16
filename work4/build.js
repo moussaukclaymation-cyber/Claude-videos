@@ -33,7 +33,7 @@ const BLOCKS = [
   { text: 'El Bradford está todo metido atrás, con casi todos sus jugadores dentro del área, y el City toca y toca, de un lado a otro, buscando un hueco.',
     segs: [{ k: 'clip', a: 4.0, b: 7.9, trk: 'L', g: 'E', interp: true }] },
   { text: 'Y entonces aparece Cherki. Recibe en la frontal, con dos defensores del Bradford delante, y parece que no tiene espacio para nada.',
-    segs: [{ k: 'clip', a: 47.3, b: 48.2, speed: 0.33, trk: 'W', g: 'E', interp: true, xf: 0.4 }, { k: 'freeze', t: 48.2, trk: 'W', g: 'E' }],
+    segs: [{ k: 'clip', a: 47.5, b: 48.2, speed: 0.26, trk: 'W', g: 'E', interp: true, xf: 0.4 }, { k: 'freeze', t: 48.2, trk: 'W', g: 'E' }],
     stickers: [{ type: 'tri', at: { seg: 1, off: 0.05 }, x: 890, tip: 623, w: 50, h: 42 },
                { type: 'circle', at: { word: 9 }, x: 201, y: 736, r: 90 },
                { type: 'circle', at: { word: 9 }, x: 856, y: 515, r: 65 }] },
