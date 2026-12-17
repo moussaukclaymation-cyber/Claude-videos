@@ -1,5 +1,7 @@
 # Consignes vidéos « analyse de but » (@kalaboch11)
 
+> Le guide complet est dans `master_prompt/MASTER_PROMPT_v2.md` (version PDF à côté). Le suivre pour chaque nouvelle vidéo.
+
 ## Étape 0 – Choix du but (à chaque nouvelle vidéo)
 1. Rechercher le but le plus regardé / le plus viral des dernières 24 h sur YouTube :
    `yt-dlp --flat-playlist --playlist-end 15 --print "%(id)s | %(view_count)s | %(duration)s | %(channel)s | %(title)s" "https://www.youtube.com/results?search_query=<golazo|goal|gol>&sp=CAMSAggC"`
